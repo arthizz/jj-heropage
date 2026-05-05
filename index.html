@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>JJ Web Designs</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script src="tailwindconfig.js"></script>
+<link rel="stylesheet" href="main.css">
+
+</head>
+
+<body class="bg-[#0d0d1a] text-slate-100 overflow-x-hidden noise min-h-screen">
+
+  <div class="fixed inset-0 z-0 pointer-events-none"
+       style="background:
+         radial-gradient(ellipse 60% 50% at 80% 20%, rgba(124,58,237,0.18) 0%, transparent 70%),
+         radial-gradient(ellipse 50% 40% at 10% 80%, rgba(236,72,153,0.12) 0%, transparent 70%);">
+  </div>
+
+  <!-- <nav id="nav"
+       class="fixed top-0 left-0 right-0 z-50 border-b border-transparent
+              transition-all duration-500 opacity-0 -translate-y-5">
+
+    <div class="flex items-center justify-between px-5 sm:px-8 lg:px-12 py-4 lg:py-5">
+
+      <div class="flex items-center gap-2 font-syne font-extrabold text-sm tracking-tight">
+        <div class="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-black text-white gradient-btnn shrink-0">
+          JJ
+        </div>
+        Web Designs
+      </div>
+
+      <ul class="hidden lg:flex items-center gap-8 list-none">
+        <li><a href="#" class="text-slate-400 text-sm hover:text-white transition-colors duration-200">Services</a></li>
+        <li><a href="#" class="text-slate-400 text-sm hover:text-white transition-colors duration-200">Work</a></li>
+        <li><a href="#" class="text-slate-400 text-sm hover:text-white transition-colors duration-200">Process</a></li>
+        <li><a href="#" class="text-slate-400 text-sm hover:text-white transition-colors duration-200">Pricing</a></li>
+        <li><a href="#" class="text-slate-400 text-sm hover:text-white transition-colors duration-200">FAQ</a></li>
+      </ul>
+
+      <button class="hidden lg:block gradient-btnn text-white text-sm font-semibold px-6 py-2.5 rounded-full
+                     transition-all duration-300 hover:-translate-y-0.5
+                     shadow-[0_4px_20px_rgba(124,58,237,0.3)]
+                     hover:shadow-[0_8px_30px_rgba(124,58,237,0.5)]">
+        Get a Quote
+      </button>
+
+      <button id="hamburger" class="lg:hidden flex flex-col gap-1.5 p-1" aria-label="Menu">
+        <span class="block w-6 h-0.5 bg-slate-300 transition-all duration-300" id="h1"></span>
+        <span class="block w-6 h-0.5 bg-slate-300 transition-all duration-300" id="h2"></span>
+        <span class="block w-4 h-0.5 bg-slate-300 transition-all duration-300 self-end" id="h3"></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="lg:hidden bg-[#0d0d1a]/95 backdrop-blur-xl border-t border-white/10">
+      <ul class="flex flex-col px-5 py-4 gap-4 list-none">
+        <li><a href="#" class="text-slate-300 text-base hover:text-white transition-colors">Services</a></li>
+        <li><a href="#" class="text-slate-300 text-base hover:text-white transition-colors">Work</a></li>
+        <li><a href="#" class="text-slate-300 text-base hover:text-white transition-colors">Process</a></li>
+        <li><a href="#" class="text-slate-300 text-base hover:text-white transition-colors">Pricing</a></li>
+        <li><a href="#" class="text-slate-300 text-base hover:text-white transition-colors">FAQ</a></li>
+        <li class="pt-2">
+          <button class="gradient-btnn text-white text-sm font-semibold w-full py-3 rounded-full">Get a Quote</button>
+        </li>
+      </ul>
+    </div>
+  </nav> -->
+
+  <section class="relative z-10 min-h-screen
+                  flex flex-col lg:grid lg:grid-cols-2
+                  items-center justify-center
+                  gap-12 lg:gap-16
+                  px-5 sm:px-8 lg:px-12
+                  pt-28 sm:pt-32 pb-16
+                  max-w-[1400px] mx-auto">
+
+    <div class="flex flex-col gap-6 lg:gap-8 w-full">
+
+      <div id="badge"
+           class="inline-flex items-center gap-2 bg-white/5 border border-white/10
+                  px-4 py-2 rounded-full text-xs text-slate-400 w-fit opacity-0 translate-y-2">
+        <span class="w-1.5 h-1.5 rounded-full gradient-btnn animate-pulse2 shrink-0"></span>
+        Websites engineered to convert
+      </div>
+
+      <h1 id="headline"
+          class="font-syne font-extrabold leading-[1.05] tracking-tight opacity-0
+                 text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl">
+        <span class="line-clip"><span class="line-inner">Websites that</span></span>
+        <span class="line-clip"><span class="line-inner">don't just look</span></span>
+        <span class="line-clip"><span class="line-inner gradient-blue">good — they</span></span>
+        <span class="line-clip"><span class="line-inner gradient-pink">bring you customers.</span></span>
+      </h1>
+
+      <p id="sub"
+         class="text-slate-400 text-base sm:text-[1.05rem] leading-relaxed
+                max-w-sm sm:max-w-md opacity-0 translate-y-4">
+        Premium, conversion-focused websites for ambitious local businesses.
+        Designed, built, and launched in 7 days. From £299.
+      </p>
+
+      <div id="cta" class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5 opacity-0 translate-y-4">
+        <a href="#"
+           class="inline-flex items-center gap-2 gradient-btnn text-white font-semibold
+                  text-sm sm:text-[0.95rem] px-6 sm:px-7 py-3 sm:py-3.5 rounded-full
+                  transition-all duration-300 hover:-translate-y-0.5
+                  shadow-[0_4px_20px_rgba(124,58,237,0.3)]
+                  hover:shadow-[0_12px_40px_rgba(124,58,237,0.5)]
+                  w-full sm:w-auto justify-center sm:justify-start">
+          Get my free website plan
+          <svg id="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#"
+           class="text-slate-100 text-sm sm:text-[0.95rem] font-medium
+                  border-b border-white/20 pb-0.5
+                  hover:border-white transition-colors duration-200 self-center sm:self-auto">
+          View our work →
+        </a>
+      </div>
+
+      <div id="stats"
+           class="flex items-center gap-5 sm:gap-8 pt-5 sm:pt-6 border-t border-white/10 opacity-0 translate-y-4
+                  flex-wrap">
+
+        <div class="flex flex-col gap-0.5 sm:gap-1">
+          <span class="font-syne font-extrabold text-xl sm:text-2xl gradient-pink">7 days</span>
+          <span class="text-[0.7rem] sm:text-xs text-slate-400">Live turnaround</span>
+        </div>
+
+        <div class="w-px h-8 sm:h-9 bg-white/10"></div>
+
+        <div class="flex flex-col gap-0.5 sm:gap-1">
+          <span class="text-yellow-400 tracking-widest text-xs sm:text-sm">★★★★★</span>
+          <span class="text-[0.7rem] sm:text-xs text-slate-400">5-star rated</span>
+        </div>
+
+        <div class="w-px h-8 sm:h-9 bg-white/10"></div>
+
+        <div class="flex flex-col gap-0.5 sm:gap-1">
+          <span id="counter" class="font-syne font-extrabold text-xl sm:text-2xl gradient-blue">50+</span>
+          <span class="text-[0.7rem] sm:text-xs text-slate-400">Projects delivered</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div id="hero-right"
+         class="relative w-full opacity-0 translate-x-4 lg:translate-x-8 scale-[0.97]
+                h-[300px] sm:h-[380px] md:h-[420px] lg:h-[520px]"
+         style="perspective:800px;">
+
+      <div class="absolute top-1/2 left-1/2 w-[120%] h-[120%] rounded-full pointer-events-none -z-10 animate-breathe"
+           style="transform:translate(-50%,-50%);
+                  background:radial-gradient(ellipse, rgba(124,58,237,0.14) 0%, transparent 70%);">
+      </div>
+
+      <div class="hidden sm:flex absolute -top-4 -right-2 lg:-top-5 lg:-right-7 animate-float2 z-20
+                  gradient-btnn text-white text-xs sm:text-sm font-bold
+                  px-3 sm:px-4 py-2 sm:py-2.5 rounded-full
+                  shadow-[0_8px_30px_rgba(124,58,237,0.4)]
+                  items-center gap-2 whitespace-nowrap">
+        ✦ Pimlico Plumbers
+      </div>
+
+      <div class="absolute inset-x-0 top-0
+                  h-[calc(100%-60px)] sm:h-[calc(100%-80px)] lg:h-[390px]
+                  bg-[#1a1a2e] border border-white/10 rounded-xl lg:rounded-2xl overflow-hidden
+                  shadow-[0_20px_50px_rgba(0,0,0,0.5),0_0_0_1px_rgba(255,255,255,0.05)]
+                  lg:shadow-[0_40px_80px_rgba(0,0,0,0.6),0_0_0_1px_rgba(255,255,255,0.05)]
+                  transition-all duration-500 hover:-translate-y-1 lg:hover:-translate-y-2
+                  hover:shadow-[0_40px_80px_rgba(0,0,0,0.65),0_0_30px_rgba(124,58,237,0.15)]">
+
+        <div class="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 sm:py-3
+                    bg-white/[0.03] border-b border-white/[0.06]">
+          <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#ff5f57]"></span>
+          <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#ffbd2e]"></span>
+          <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#28c940]"></span>
+          <div class="flex-1 bg-white/[0.06] rounded-md px-2 sm:px-3 py-1 text-[0.65rem] sm:text-xs text-slate-400">
+            jefesbarbers.co.uk
+          </div>
+        </div>
+
+        <div class="h-[calc(100%-36px)] sm:h-[calc(100%-44px)] bg-[#f5f0e8] flex flex-col">
+
+          <div class="bg-[#1a1a1a] text-[#e8de8c] flex items-center justify-between px-3 sm:px-5 py-1.5 sm:py-2">
+            <span class="text-[0.6rem] sm:text-[0.65rem] font-black tracking-[0.15em] uppercase">JEFE'S</span>
+            <div class="hidden sm:flex gap-3 sm:gap-4 text-[0.5rem] sm:text-[0.55rem] tracking-widest uppercase">
+              <span>ABOUT</span><span>BARBERS</span><span>SERVICES</span><span>LOCATIONS</span>
+            </div>
+          </div>
+
+          <div class="flex-1 relative overflow-hidden"
+               style="background:linear-gradient(160deg,#2a2a2a 60%,#3d2a1a 100%);">
+            <div class="absolute bottom-0 right-[10%] w-[55%] h-[90%] rounded-t-[40%] opacity-60"
+                 style="background:linear-gradient(180deg,#4a3520,#2a1a0a);"></div>
+            <div class="absolute top-2 left-2 sm:top-3 sm:left-3 bg-[#e8de8c] text-[#1a1a1a]
+                        text-[0.5rem] sm:text-[0.55rem] font-bold uppercase tracking-wider px-1.5 sm:px-2 py-0.5 sm:py-1 rounded">
+              <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjefesbarbers.co.uk?w=900&h=700" alt="">
+            </div>
+          </div>
+
+          <div class="bg-[#e8de8c] px-3 sm:px-5 py-2 sm:py-2.5 flex items-center justify-between">
+            <span class="text-[0.55rem] sm:text-[0.6rem] font-bold text-[#1a1a1a] uppercase tracking-wider">Book your style</span>
+            <div class="bg-[#1a1a1a] text-[#e8de8c] text-[0.5rem] sm:text-[0.55rem] font-bold px-2 sm:px-2.5 py-0.5 sm:py-1 rounded">
+              Book Now
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden sm:block absolute -bottom-2 lg:-bottom-4 -left-4 lg:-left-14
+                  w-[150px] lg:w-[200px] h-[110px] lg:h-[145px] animate-float1 z-10
+                  bg-[#1a1a2e] border border-white/10 rounded-xl overflow-hidden
+                  shadow-[0_20px_50px_rgba(0,0,0,0.5)]" style="height: 200px;">
+        <div class="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2
+                    bg-white/[0.03] border-b border-white/[0.06]">
+          <span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#ff5f57]"></span>
+          <span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#ffbd2e]"></span>
+          <span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#28c940]"></span>
+          <div class="flex-1 bg-white/[0.06] rounded px-1.5 sm:px-2 py-0.5 text-[0.55rem] sm:text-[0.6rem] text-slate-400 truncate">
+            thehumblebarber.co.uk
+          </div>
+        </div>
+        <div class="p-1.5 sm:p-2 flex flex-col gap-1.5 sm:gap-2 h-[calc(100%-26px)] sm:h-[calc(100%-30px)]"
+             style="background:linear-gradient(135deg,#2d1f3a,#1a1530);">
+          <div class="flex-1 bg-white/[0.05] rounded-md flex items-center justify-center
+                      text-blue-400 text-[0.5rem] sm:text-[0.55rem]">
+            <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fthehumblebarber1972.co.uk?w=400&h=250" alt="">
+          </div>
+          <div class="bg-white/[0.05] rounded px-1.5 sm:px-2 py-0.5 sm:py-1
+                      text-[0.55rem] sm:text-[0.6rem] font-semibold text-center text-slate-200">
+            The Humble Barber ↗
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hidden sm:flex absolute bottom-6 lg:bottom-8 left-1/2 -translate-x-1/2
+                flex-col items-center gap-2 text-slate-500
+                text-[0.7rem] tracking-[0.1em] uppercase opacity-0 animate-fadeUp">
+      <span>scroll</span>
+      <div class="w-px h-8 lg:h-10 bg-gradient-to-b from-transparent to-slate-500 animate-scrollDrop"></div>
+    </div>
+
+  </section>
+
+
+<script src="main.js"></script>
+</body>
+</html>
